@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.zoom-container{
+    width: 400px;      /* you can change */
+    overflow: hidden;
+}
+
+.auto-zoom{
+    width: 100%;
+    animation: zoomEffect 6s ease-in-out infinite;
+}
+
+@keyframes zoomEffect {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.25);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="zoom-container">
+    <img 
+      src="https://media.istockphoto.com/id/183823997/photo/zen-rock-garden.jpg?s=612x612&w=0&k=20&c=PIBfWbcZrEst4g2UF3cyPmAdJ1OOwlvUaMDndsIhSTM=" 
+      class="auto-zoom">
+</div>
+
+</body>
+</html>

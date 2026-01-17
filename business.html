@@ -1,0 +1,432 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ananth project</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+    <style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    color: #1f2937;
+}
+
+/* ===== HEADER ===== */
+header {
+    background: #fff;
+    padding: 15px 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 45px;
+}
+
+.logo span {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1fa187;
+}
+
+nav a {
+    margin-left: 30px;
+    text-decoration: none;
+    color: #1f2937;
+    font-weight: 500;
+}
+
+/* ===== HERO ===== */
+.hero {
+    position: relative;
+}
+
+.hero img {
+    width: 100%;
+    height: 520px;
+    object-fit: cover;
+}
+
+.hero-text {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: rgba(0,0,0,0.4);
+}
+
+.hero-text h1 {
+    color: #fff;
+    font-size: 44px;
+    max-width: 900px;
+    line-height: 1.3;
+}
+
+/* ===== ABOUT ===== */
+.about {
+    padding: 80px;
+    display: flex;
+    gap: 60px;
+    align-items: center;
+}
+
+.about img {
+    width: 50%;
+    border-radius: 12px;
+}
+
+.about-content span {
+    color: #1fa187;
+    font-weight: 600;
+}
+
+.about-content h2 {
+    font-size: 38px;
+    margin: 10px 0 20px;
+}
+
+.about-content p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 28px;
+    background: #1fa187;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+/* ===== VISION & MISSION ===== */
+.vm {
+    padding: 80px;
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+    background: #fafafa;
+}
+
+.vm-box {
+    display: flex;
+    gap: 20px;
+}
+
+.vm-box img {
+    width: 60px;
+}
+
+.vm-box h3 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+/* ===== PRODUCTS ===== */
+.products {
+    padding: 80px;
+    text-align: center;
+}
+
+.products span {
+    color: #1fa187;
+    font-weight: 600;
+}
+
+.products h2 {
+    font-size: 40px;
+    margin: 10px 0 50px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 60px;
+}
+
+.product img {
+    width: 100%;
+    max-width: 420px;
+}
+
+.product h3 {
+    margin: 20px 0 10px;
+    font-size: 22px;
+}
+
+.product p {
+    max-width: 420px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #e5e5e5;
+    padding: 60px 80px;
+    display: grid;
+    grid-template-columns: 2fr 1fr 2fr;
+    gap: 40px;
+}
+
+footer h4 {
+    margin-bottom: 15px;
+}
+
+footer p, footer a {
+    color: #1f2937;
+    text-decoration: none;
+    line-height: 1.8;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+    header, .about, .vm, .products, footer {
+        padding: 40px;
+    }
+
+    .about, .vm {
+        flex-direction: column;
+    }
+
+    .about img {
+        width: 100%;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        grid-template-columns: 1fr;
+    }
+    
+}
+
+
+
+
+
+
+
+
+.hero {
+    position: relative;
+    height: 520px;
+}
+
+.hero-img-wrapper {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.hero-zoom {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    animation: heroZoom 8s ease-in-out infinite;
+}
+
+@keyframes heroZoom {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.25); /* zoom in */
+    }
+    100% {
+        transform: scale(1);   /* zoom out */
+    }
+}
+
+.hero-text {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0,0,0,0.4);
+    text-align: center;
+}
+
+
+
+
+
+
+
+</style>
+</head>
+<body>
+
+    <header>
+    <div class="logo">
+        <img  src="../stones/css/images/logobusiness.png" style="width: 150px; height:50; auto;">
+        
+    </div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Products</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<!-- <section class="hero">
+    <img src="https://media.istockphoto.com/id/183823997/photo/zen-rock-garden.jpg?s=612x612&w=0&k=20&c=PIBfWbcZrEst4g2UF3cyPmAdJ1OOwlvUaMDndsIhSTM=">
+    <div class="hero-text elementor-background-overlay">
+        
+        <h1>We Provide Premium Quality<br>Industrial Minerals and Quartz</h1>
+        
+    </div>
+</section> -->
+
+
+
+<section class="hero">
+    <div class="hero-img-wrapper">
+        <img 
+          src="https://media.istockphoto.com/id/183823997/photo/zen-rock-garden.jpg?s=612x612&w=0&k=20&c=PIBfWbcZrEst4g2UF3cyPmAdJ1OOwlvUaMDndsIhSTM=" 
+          class="hero-zoom">
+    </div>
+
+    <div class="hero-text elementor-background-overlay">
+        <h1>We Provide Premium Quality<br>Industrial Minerals and Quartz</h1>
+    </div>
+</section>
+
+
+
+
+<section class="about">
+    <img src="https://quartzkingdom.com/wp-content/uploads/2024/07/IMG-20240718-WA0009.jpg">
+    <div class="about-content">
+        <span>— WELCOME TO GLOBAL TRADERS</span>
+        <h2>About Us</h2>
+        <p>
+            Welcome to Global Traders, where quality meets integrity.
+            We are dedicated to being the sovereign of quartz minerals,
+            providing high-quality, ethically sourced quartz to various industries.
+        </p>
+        <a href="#" class="btn">Know More</a>
+    </div>
+</section>
+
+<section class="vm">
+    <div class="vm-box">
+        <img src="	https://quartzkingdom.com/wp-content/uploads/2024/07/eyeball.png">
+        <div>
+            <h3>Vision</h3>
+            <p>
+                To be the world’s leading supplier of high-quality,
+                ethically sourced quartz while fostering responsible practices.
+            </p>
+        </div>
+    </div>
+
+    <div class="vm-box">
+        <img src="https://quartzkingdom.com/wp-content/uploads/2024/07/leadership.png">
+        <div>
+            <h3>Mission</h3>
+            <p>
+                Deliver premium quartz meeting global standards while supporting
+                communities and maintaining customer trust.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="products">
+    <span>— OUR PRODUCT</span>
+    <h2>Our Products Collection</h2>
+
+    <div class="product-grid">
+        <div class="product">
+            <img src="https://quartzkingdom.com/wp-content/uploads/2024/07/product1.png">
+            <h3>Mica Quartz – A1 Grade</h3>
+            <p>Our Mica Quartz is of A1 Grade quality, known for its exceptional purity and performance. This product</p>
+            <a href="#" class="btn">Know More</a>
+        </div>
+
+        <div class="product">
+            <img src="	https://quartzkingdom.com/wp-content/uploads/2024/07/product2.png">
+            <h3>Quartz Granular – A1 Grade</h3>
+            <p>Quartz Granular of A1 Grade is meticulously processed to ensure consistent granule size and purity.</p>
+            <a href="#" class="btn">Know More</a>
+        </div>
+
+        <div class="product">
+            <img src="	https://quartzkingdom.com/wp-content/uploads/2024/07/product3.png">
+            <h3>Quartz Glassy – A1 Grade</h3>
+            <p>Our A1 Grade Quartz Glassy is distinguished by its brilliant transparency and high purity levels.</p>
+            <a href="#" class="btn">Know More</a>
+        </div>
+
+        <div class="product">
+            <img src="https://quartzkingdom.com/wp-content/uploads/2024/07/product.png">
+            <h3>Quartz Powder – B Grade</h3>
+            <p>Quartz Powder of B Grade is a versatile product suitable for various industrial uses where high purity is not a...</p>
+            <a href="#" class="btn">Know More</a>
+        </div>
+
+
+        <div class="product">
+            <img src="../stones/css/images/quartzite.jpeg">
+            <h3>Quartzite – A1 Grade</h3>
+            <p>Quartzite, a durable metamorphic rock with 95%+ silica, suits high-end countertops and industrial uses. Sourced from Andhra Pradesh quarries, our A1-grade slabs offer superior hardness and low porosity.</p>
+            <a href="#" class="btn">Know More</a>
+        </div>
+
+
+    </div>
+</section>
+
+<footer>
+    <div>
+        <h4>Global Traders</h4>
+        <p>Welcome to Global Traders, where quality meets integrity.</p>
+    </div>
+
+    <div>
+        <h4>Quick Links</h4>
+        <p>Home<br>About<br>Products<br>Contact</p>
+    </div>
+
+    <div>
+        <h4>Contact Us</h4>
+        <p>
+            +91 0000000000<br>
+            info@globaltrader.com<br>
+            Madhapur, Hyderabad 500081
+        </p>
+
+    </div>
+</footer>
+
+
+    <!-- Bootstrap JS (for dropdowns, modals, navbar etc.) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
